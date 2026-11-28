@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #fff8dc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px gray;
+}
+
+h1 {
+    color: crimson;
+}
+
+#result {
+    font-size: 36px;
+    margin: 30px 0;
+    font-weight: bold;
+}
+
+button {
+    font-size: 20px;
+    padding: 10px 30px;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    background-color: orange;
+    color: white;
+}
+
+button:hover {
+    background-color: darkorange;
+}
